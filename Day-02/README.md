@@ -505,4 +505,4 @@ PMOS conversions           Vin  = VGSp + VDD        Vout = VDSp + VDD
 Current balance            IDSp = − IDSn            |IDSp| = |IDSn|
 ```
 
-> **Note:** the unified expression and the velocity-saturation approximation are simplified teaching models. Real SKY130 simulations use foundry compact models. Check the exact convention for `Ec` and `VDSAT` against your original lecture slide before using them in a calculation.
+
