@@ -273,7 +273,7 @@ VM = 0.87691 V          (ideal centre = VDD/2 = 0.9 V)
 
 The values differ from the lecture example because they come from a different technology (SKY130, VDD = 1.8 V, L = 0.15 µm) than the 0.25 µm lecture example. Vm is slightly below the centre, which means the NMOS is a little stronger than the PMOS at this sizing. A ratio a little above 2.33 would move it to 0.9 V.
 
-![VTC measurement](images/vtc_measure.png)
+![VTC measurement](images/vtc.png)
 
 ### 6.2 Propagation delays from the transient analysis
 
@@ -294,7 +294,7 @@ print tPHL tPLH tPD
 
 `tPLH` is larger than `tPHL`: the PMOS is still a little weaker than the NMOS even at 2.33×. This agrees with the Vm result above (Vm slightly below VDD/2).
 
-![Transient measurement](images/trans_measure.png)
+![Transient measurement](images/trans.png)
 
 ---
 
